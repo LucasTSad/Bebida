@@ -3,9 +3,6 @@ package org.example;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-/**
- * Testes do Padrão Decorator para a cafeteria.
- */
 class CafeDecoratorTest {
 
     // ── Componente base ────────────────────────────────────────────────
